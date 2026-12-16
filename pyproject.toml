@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azure-archkit"
+version = "0.1.0"
+description = "Editable Azure architecture drawings for PowerPoint"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["lxml>=4.9", "Pillow>=10", "python-pptx>=1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
